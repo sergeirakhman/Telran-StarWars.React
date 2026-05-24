@@ -6,3 +6,5 @@ export const starWarsInfo = "Star Wars is an American media franchise created by
 export const navItems = ["Home", "About me", "Star wars", "Contact"]
 
 export const baseApiUrl = "https://sw-info-api.herokuapp.com/";
+
+export const daysLimit = 1000 * 60 * 60 * 24 * 30;
