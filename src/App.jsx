@@ -1,18 +1,20 @@
-import React, { useState } from 'react'
-import 'bootstrap/dist/css/bootstrap.min.css'
+import React from 'react'
 import './App.css'
 import Header from "./components/header/header.jsx";
 import Content from "./components/content/content.jsx";
 import Footer from "./components/footer/footer.jsx";
 import {navItems} from "./utils/constants.js";
+import {StarWarsContext} from "./utils/context.js";
 
 function App() {
-    const [currentPage, setCurrentPage] = React.useState(navItems[0]);
+    const [page, setPage] = React.useState(navItems[0]);
     return (
-        <div className={'container-fluid'}>
-            <Header changePage={setCurrentPage} />
-            <Content page={currentPage} />
-            <Footer />
+        <div className={'mx-2'}>
+            <StarWarsContext value={{page, changePage: setPage}}>
+                <Header />
+                <Content />
+                <Footer />
+            </StarWarsContext>
         </div>
     )
 }

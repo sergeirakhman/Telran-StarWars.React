@@ -1,11 +1,10 @@
-import React from 'react';
 import Menu from "./menu.jsx";
 
-const Header = ({changePage}) => {
+const Header = () => {
     return (
-        <header className={'rounded-top-5'}>
-            <Menu changePage={changePage}/>
-            <h1 className={'text-center fs-1 py-4'}>Luke Skywalker</h1>
+        <header className={'rounded-t-3xl bg-gray-700/60'}>
+            <Menu />
+            <h1 className={'text-center text-4xl py-6'}>Luke Skywalker</h1>
         </header>
     );
 };

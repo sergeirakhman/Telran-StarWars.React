@@ -8,3 +8,15 @@ export const navItems = ["Home", "About me", "Star wars", "Contact"]
 export const baseApiUrl = "https://sw-info-api.herokuapp.com/";
 
 export const daysLimit = 1000 * 60 * 60 * 24 * 30;
+
+export const fieldsInfo = [
+    {name: "gender", label: "Gender"},
+    {name: "skin_color", label: "Skin color"},
+    {name: "hair_color", label: "Hair color"},
+    {name: "height", label: "Height"},
+    {name: "eye_color", label: "Eye color"},
+    {name: "mass", label: "Mass"},
+    {name: "birth_year", label: "Birth year"}
+];
+
+export const fieldsMapper = new Map(fieldsInfo.map(field => ([field.name, field])));

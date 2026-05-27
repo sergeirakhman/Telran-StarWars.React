@@ -1,9 +1,8 @@
-import React, {useEffect} from 'react';
 import {starWarsInfo} from "../../../../utils/constants.js";
 
 const StarWars = () => {
         return (
-        <p className={'far-galaxy fs-1 lh-2'}>{starWarsInfo}</p>
+        <p className={'text-justify text-3xl tracking-widest leading-normal'}>{starWarsInfo}</p>
     );
 };
 

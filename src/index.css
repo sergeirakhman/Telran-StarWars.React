@@ -109,3 +109,20 @@
 /*  padding: 4px 8px;*/
 /*  background: var(--code-bg);*/
 /*}*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poller+One&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-poller: 'Poller One', sans-serif;
+    --background-image-sky: url('./assets/images/sky.jpg');
+    --color-main: #ffc500;
+    --color-danger: rgba(204, 3, 35, .5);
+    --shadow-hero: .6rem .6rem .6rem gray;
+}
+
+@layer base {
+    body {
+        @apply font-poller text-main bg-sky bg-fixed
+    }
+}
